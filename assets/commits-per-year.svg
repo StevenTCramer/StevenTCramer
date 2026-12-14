@@ -31,17 +31,17 @@
 <rect x="465.4" y="267.1" width="46.3" height="10.9" rx="3" fill="#004F78"><title>2022: 1047 commits</title></rect>
 <text x="488.6" y="261.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">1,047</text>
 <text x="488.6" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6B73">2022</text>
-<rect x="542.6" y="273.2" width="46.3" height="4.8" rx="3" fill="#004F78"><title>2023: 462 commits</title></rect>
-<text x="565.8" y="267.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">462</text>
+<rect x="542.6" y="273.3" width="46.3" height="4.7" rx="3" fill="#004F78"><title>2023: 448 commits</title></rect>
+<text x="565.8" y="267.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">448</text>
 <text x="565.8" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6B73">2023</text>
-<rect x="619.8" y="250.7" width="46.3" height="27.3" rx="3" fill="#004F78"><title>2024: 2621 commits</title></rect>
-<text x="643.0" y="244.7" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">2,621</text>
+<rect x="619.8" y="250.7" width="46.3" height="27.3" rx="3" fill="#004F78"><title>2024: 2623 commits</title></rect>
+<text x="643.0" y="244.7" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">2,623</text>
 <text x="643.0" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6B73">2024</text>
-<rect x="697.0" y="223.1" width="46.3" height="54.9" rx="3" fill="#004F78"><title>2025: 5280 commits</title></rect>
-<text x="720.2" y="217.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">5,280</text>
+<rect x="697.0" y="222.8" width="46.3" height="55.2" rx="3" fill="#004F78"><title>2025: 5308 commits</title></rect>
+<text x="720.2" y="216.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">5,308</text>
 <text x="720.2" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6B73">2025</text>
-<rect x="774.2" y="107.8" width="46.3" height="170.2" rx="3" fill="#00CCFF"><title>2026: 16369 commits</title></rect>
-<text x="797.4" y="101.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">16,369</text>
+<rect x="774.2" y="83.3" width="46.3" height="194.7" rx="3" fill="#00CCFF"><title>2026: 18720 commits</title></rect>
+<text x="797.4" y="77.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2D33">18,720</text>
 <text x="797.4" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6B73">2026 so far</text>
-<text x="24" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6B73">Counts commits under this GitHub identity on public repos.  Updated 2026-12-07.</text>
+<text x="24" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6B73">Counts commits under this GitHub identity on public repos.  Updated 2026-12-14.</text>
 </svg>
